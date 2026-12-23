@@ -160,7 +160,7 @@
       });
     }
   }
-})({"eCaOw":[function(require,module,exports,__globalThis) {
+})({"dSAMp":[function(require,module,exports,__globalThis) {
 var global = arguments[3];
 var HMR_HOST = null;
 var HMR_PORT = 1234;
@@ -168,7 +168,7 @@ var HMR_SERVER_PORT = 1234;
 var HMR_SECURE = false;
 var HMR_ENV_HASH = "d6ea1d42532a7575";
 var HMR_USE_SSE = false;
-module.bundle.HMR_BUNDLE_ID = "38706c9c2b9c29b7";
+module.bundle.HMR_BUNDLE_ID = "fa106cde4dd5bb4f";
 "use strict";
 /* global HMR_HOST, HMR_PORT, HMR_SERVER_PORT, HMR_ENV_HASH, HMR_SECURE, HMR_USE_SSE, chrome, browser, __parcel__import__, __parcel__importScripts__, ServiceWorkerGlobalScope */ /*::
 import type {
@@ -822,7 +822,7 @@ function setupMainGameContainer() {
         // If any location has been checked on/before startup, display that.
         for (let locationId of (0, _loginJs.client).room.checkedLocations)displayLocationChecked(locationId);
         // Show the main game container now that it is ready!
-        (0, _jqueryDefault.default)("#main-game-container").show();
+        (0, _jqueryDefault.default)("#main-game-container").css("display", "flex");
     }
     // Update the website icon to show whether any items are in logic.
     updateIcon();
@@ -1135,7 +1135,7 @@ function displayItemSent(locationID) {
     });
 }
 
-},{"jquery":"hgMhh","./login.js":"ly455","./settings.js":"hHf3b","bundle-text:../../assets/images/Empty Chest.svg":"66Z07","bundle-text:../../assets/images/Locked Chest.svg":"gUeNL","bundle-text:../../assets/images/Unlocked Chest.svg":"erxC6","bundle-text:../../assets/images/AP Icon.svg":"2U4T9","bundle-text:../../assets/images/AP Icon colorless.svg":"6ZCis","bundle-text:../../assets/images/AP Icon progression.svg":"anuO7","bundle-text:../../assets/images/Key.svg":"4eT6U","bundle-text:../../assets/images/poop-svgrepo-com.svg":"1lMGR","@parcel/transformer-js/src/esmodule-helpers.js":"gkKU3","./textClient.js":"6qtxO"}],"hgMhh":[function(require,module,exports,__globalThis) {
+},{"jquery":"hgMhh","./login.js":"ly455","./settings.js":"hHf3b","./textClient.js":"6qtxO","bundle-text:../../assets/images/Empty Chest.svg":"66Z07","bundle-text:../../assets/images/Locked Chest.svg":"gUeNL","bundle-text:../../assets/images/Unlocked Chest.svg":"erxC6","bundle-text:../../assets/images/AP Icon.svg":"2U4T9","bundle-text:../../assets/images/AP Icon colorless.svg":"6ZCis","bundle-text:../../assets/images/AP Icon progression.svg":"anuO7","bundle-text:../../assets/images/Key.svg":"4eT6U","bundle-text:../../assets/images/poop-svgrepo-com.svg":"1lMGR","@parcel/transformer-js/src/esmodule-helpers.js":"gkKU3"}],"hgMhh":[function(require,module,exports,__globalThis) {
 /*!
  * jQuery JavaScript Library v3.7.1
  * https://jquery.com/
@@ -10054,6 +10054,6 @@ module.exports = "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><!
 },{}],"1lMGR":[function(require,module,exports,__globalThis) {
 module.exports = "<?xml version=\"1.0\" encoding=\"utf-8\"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"#84551f\" width=\"800px\" height=\"800px\" viewBox=\"0 0 512 512\"><path d=\"M451.36 369.14C468.66 355.99 480 335.41 480 312c0-39.77-32.24-72-72-72h-14.07c13.42-11.73 22.07-28.78 22.07-48 0-35.35-28.65-64-64-64h-5.88c3.57-10.05 5.88-20.72 5.88-32 0-53.02-42.98-96-96-96-5.17 0-10.15.74-15.11 1.52C250.31 14.64 256 30.62 256 48c0 44.18-35.82 80-80 80h-16c-35.35 0-64 28.65-64 64 0 19.22 8.65 36.27 22.07 48H104c-39.76 0-72 32.23-72 72 0 23.41 11.34 43.99 28.64 57.14C26.31 374.62 0 404.12 0 440c0 39.76 32.24 72 72 72h368c39.76 0 72-32.24 72-72 0-35.88-26.31-65.38-60.64-70.86z\"/></svg>";
 
-},{}]},["eCaOw","6me0k"], "6me0k", "parcelRequire04ca", {})
+},{}]},["dSAMp","6me0k"], "6me0k", "parcelRequire04ca", {})
 
 //# sourceMappingURL=mainGame.js.map

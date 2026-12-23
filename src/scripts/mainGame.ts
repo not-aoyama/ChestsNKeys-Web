@@ -140,7 +140,7 @@ export function setupMainGameContainer() : void {
         }
 
         // Show the main game container now that it is ready!
-        $("#main-game-container").show();
+        $("#main-game-container").css("display", "flex");
     }
 
     // Update the website icon to show whether any items are in logic.
