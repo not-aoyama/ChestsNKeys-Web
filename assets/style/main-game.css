@@ -1,5 +1,6 @@
 #main-game-container {
     height: 95vh; /* Make the main game take up almost the entire height of the window. */
+    flex-direction: column;
 }
 
 header {
@@ -47,6 +48,7 @@ header {
     padding: 0;
     height: 65%;
     overflow-y: auto;
+    resize: vertical;
 }
 
 #locations-list li {

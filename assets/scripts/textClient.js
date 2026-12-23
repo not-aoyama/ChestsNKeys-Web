@@ -160,7 +160,7 @@
       });
     }
   }
-})({"kLZtl":[function(require,module,exports,__globalThis) {
+})({"bNzgn":[function(require,module,exports,__globalThis) {
 var global = arguments[3];
 var HMR_HOST = null;
 var HMR_PORT = 1234;
@@ -168,7 +168,7 @@ var HMR_SERVER_PORT = 1234;
 var HMR_SECURE = false;
 var HMR_ENV_HASH = "d6ea1d42532a7575";
 var HMR_USE_SSE = false;
-module.bundle.HMR_BUNDLE_ID = "576bd69ccaf67b0b";
+module.bundle.HMR_BUNDLE_ID = "f387955f9beb947a";
 "use strict";
 /* global HMR_HOST, HMR_PORT, HMR_SERVER_PORT, HMR_ENV_HASH, HMR_SECURE, HMR_USE_SSE, chrome, browser, __parcel__import__, __parcel__importScripts__, ServiceWorkerGlobalScope */ /*::
 import type {
@@ -9568,7 +9568,7 @@ function setupMainGameContainer() {
         // If any location has been checked on/before startup, display that.
         for (let locationId of (0, _loginJs.client).room.checkedLocations)displayLocationChecked(locationId);
         // Show the main game container now that it is ready!
-        (0, _jqueryDefault.default)("#main-game-container").show();
+        (0, _jqueryDefault.default)("#main-game-container").css("display", "flex");
     }
     // Update the website icon to show whether any items are in logic.
     updateIcon();
@@ -9881,7 +9881,7 @@ function displayItemSent(locationID) {
     });
 }
 
-},{"jquery":"hgMhh","./login.js":"ly455","./settings.js":"hHf3b","bundle-text:../../assets/images/Empty Chest.svg":"66Z07","bundle-text:../../assets/images/Locked Chest.svg":"gUeNL","bundle-text:../../assets/images/Unlocked Chest.svg":"erxC6","bundle-text:../../assets/images/AP Icon.svg":"2U4T9","bundle-text:../../assets/images/AP Icon colorless.svg":"6ZCis","bundle-text:../../assets/images/AP Icon progression.svg":"anuO7","bundle-text:../../assets/images/Key.svg":"4eT6U","bundle-text:../../assets/images/poop-svgrepo-com.svg":"1lMGR","@parcel/transformer-js/src/esmodule-helpers.js":"gkKU3","./textClient.js":"6qtxO"}],"hHf3b":[function(require,module,exports,__globalThis) {
+},{"jquery":"hgMhh","./login.js":"ly455","./settings.js":"hHf3b","./textClient.js":"6qtxO","bundle-text:../../assets/images/Empty Chest.svg":"66Z07","bundle-text:../../assets/images/Locked Chest.svg":"gUeNL","bundle-text:../../assets/images/Unlocked Chest.svg":"erxC6","bundle-text:../../assets/images/AP Icon.svg":"2U4T9","bundle-text:../../assets/images/AP Icon colorless.svg":"6ZCis","bundle-text:../../assets/images/AP Icon progression.svg":"anuO7","bundle-text:../../assets/images/Key.svg":"4eT6U","bundle-text:../../assets/images/poop-svgrepo-com.svg":"1lMGR","@parcel/transformer-js/src/esmodule-helpers.js":"gkKU3"}],"hHf3b":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 // Enables other scripts to see whether sound is enabled
@@ -10054,6 +10054,6 @@ function hideWinMessage() {
     winDialog.close();
 }
 
-},{"jquery":"hgMhh","./login.js":"ly455","./mainGame.js":"6me0k","./settings.js":"hHf3b","@parcel/transformer-js/src/esmodule-helpers.js":"gkKU3"}]},["kLZtl","6qtxO"], "6qtxO", "parcelRequire04ca", {})
+},{"jquery":"hgMhh","./login.js":"ly455","./mainGame.js":"6me0k","./settings.js":"hHf3b","@parcel/transformer-js/src/esmodule-helpers.js":"gkKU3"}]},["bNzgn","6qtxO"], "6qtxO", "parcelRequire04ca", {})
 
 //# sourceMappingURL=textClient.js.map
